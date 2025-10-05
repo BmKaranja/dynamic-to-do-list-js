@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Optionally call addTask immediately on load
   // (for example, to preload a default task or test)
-  addTask();
+  addButton.addEventListener('click', addTask);
 })
 )
 
